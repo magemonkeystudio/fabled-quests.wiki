@@ -76,8 +76,3 @@ Make sure the `name` matches exactly, and that each `data` key matches the promp
 
 ---
 
-## 📁 Repository
-
-- 🔗 [FabledQuests GitHub](https://github.com/magemonkeystudio/fabled-quests)
-- 🧠 Uses the public Fabled API — no configuration outside Quests required.
-
