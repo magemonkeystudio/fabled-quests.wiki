@@ -8,8 +8,8 @@ This module does **not** add any commands or permissions. It registers automatic
 
 ## 🧩 Requirements
 
-- ✅ [Fabled](https://github.com/MageMonkeyStudio/fabled) (any supported version)
-- ✅ [Quests](https://www.spigotmc.org/resources/quests.3711/) `5.x+`
+- ✅ [Fabled](https://github.com/MageMonkeyStudio/fabled)
+- ✅ [Quests](https://www.spigotmc.org/resources/quests.3711/)
 - ✅ Drop the `FabledQuestsModule.jar` into your `/plugins/Quests/modules/` folder
 - 🔁 Restart the server or run `/quests reload`
 
